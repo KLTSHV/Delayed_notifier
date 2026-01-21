@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delayed Notifier</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Delayed Notifier</h1>
+      <p class="muted">Создайте уведомление — письмо появится в MailHog в заданное время.</p>
+      <p class="muted">
+        API: <code>http://localhost:8081</code> · MailHog: <code>http://localhost:8025</code>
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Создать уведомление</h2>
+      <form id="createForm" class="form">
+        <label>
+          Email получателя
+          <input id="recipient" type="email" required placeholder="user@local.test" />
+        </label>
+
+        <label>
+          Время отправки (RFC3339)
+          <input id="sendAt" type="text" required placeholder="2026-01-21T21:30:00+01:00" />
+        </label>
+
+        <label>
+          Сообщение
+          <textarea id="message" rows="4" required placeholder="Текст уведомления"></textarea>
+        </label>
+
+        <div class="row">
+          <button type="submit">Создать</button>
+          <button id="btnNowPlus30" type="button" class="secondary">Поставить на +30 секунд</button>
+        </div>
+
+        <div id="createResult" class="result"></div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <h2>Последние уведомления</h2>
+        <button id="refresh" class="secondary" type="button">Обновить</button>
+      </div>
+      <div id="list" class="list"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+:root {
+    --bg: #0b0c10;
+    --card: #111218;
+    --text: #e8e8ea;
+    --muted: #a7a7b0;
+    --border: #242633;
+    --accent: #6aa6ff;
+  }
+  
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  
+  .wrap {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px 48px;
+  }
+  
+  .header h1 { margin: 0 0 8px; font-size: 28px; }
+  .muted { color: var(--muted); margin: 6px 0; }
+  
+  .card {
+    margin-top: 16px;
+    padding: 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  
+  .form label { display: block; margin: 12px 0; }
+  input, textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    background: #0f1016;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+  }
+  
+  button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--accent);
+    color: #0b0c10;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  button.secondary {
+    background: transparent;
+    color: var(--text);
+  }
+  
+  .row { display: flex; gap: 12px; align-items: center; }
+  .between { justify-content: space-between; }
+  .result { margin-top: 10px; color: var(--muted); }
+  
+  .list { margin-top: 10px; display: grid; gap: 10px; }
+  .item {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #0f1016;
+  }
+  .item .top { display: flex; justify-content: space-between; gap: 12px; }
+  .badge {
+    padding: 2px 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .small { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .actions { margin-top: 10px; display: flex; gap: 10px; }
